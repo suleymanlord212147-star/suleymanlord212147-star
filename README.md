@@ -1,21 +1,22 @@
 # Süleyman Oğuş
 
-**Systems, Real-Time Embedded & Full-Stack AI Engineer**
-Low-Latency Architecture • Deterministic RTOS & Kernel Engineering • Autonomous AI Agents • Security & Distributed Systems
+**Principal Systems, Full-Stack & AI Engineer**
+End-to-End Architecture • Real-Time & Kernel Engineering • Autonomous AI Systems • Cloud, Security & Distributed Infrastructure
 
-- **Live System Demos (YouTube):** https://www.youtube.com/channel/UCiSDW2Bb2Sdhghjvs3Fxchg
-- **Engineering Portfolio (Devpost):** https://devpost.com/suleymanlord212147
+- **Live System Demos:** https://www.youtube.com/channel/UCiSDW2Bb2Sdhghjvs3Fxchg
+- **Engineering Portfolio:** https://devpost.com/suleymanlord212147
 
 ---
 
-## Engineering Identity & Core Capabilities
+## Full-Spectrum Engineering Capabilities
 
-I design and build end-to-end, production-ready software from bare-metal/RTOS drivers up to autonomous AI workflows and real-time observability dashboards:
+I architect, build, and ship complete software and systems across every layer of the stack — from bare-metal and real-time kernels up to cloud-scale platforms and autonomous AI agents:
 
-- **Real-Time & Systems Programming (`C99`, `POSIX`, `RTOS`):** Deterministic scheduling, custom resource managers, memory safety guards, high-throughput in-memory + AOF storage engines (`RESP`), and cross-compiled `x86_64` / `aarch64` builds.
-- **Autonomous AI Agents & Workflow Automation (`TypeScript`, `Python`, `MCP`):** Multi-step tool-using agents, policy-enforced approval gates, automated compliance & audit evidence pipelines, and release risk intelligence.
-- **Full-Stack & Real-Time Observability (`React`, `FastAPI`, `Node.js`, `WebSockets`):** Live telemetry studios, interactive system cockpits, and low-latency streaming interfaces.
-- **Security & Quantitative Infrastructure (`Rust`, `TypeScript`):** Transaction risk analysis, real-time network monitoring, and automated market intelligence pipelines.
+- **Systems, Kernel & Embedded Engineering (`C`, `C++`, `Rust`, `POSIX`, `RTOS`):** Real-time scheduling, custom OS resource managers, high-throughput storage engines, memory protection guards, telemetry drivers, and cross-compiled `x86_64` / `aarch64` targets.
+- **Artificial Intelligence, Voice & Autonomous Agents (`Python`, `TypeScript`, `LLM`, `MCP`):** Multi-agent orchestration, real-time voice & conversational pipelines, automated compliance/decision engines, RAG/knowledge graphs, and tool-using workflows.
+- **Full-Stack Web, APIs & Real-Time Interfaces (`TypeScript`, `React`, `Next.js`, `Node.js`, `FastAPI`, `WebSockets`):** Interactive observability studios, low-latency streaming dashboards, enterprise workflow apps, and high-concurrency REST/gRPC/RESP services.
+- **Distributed Systems, Cloud & DevOps (`Docker`, `Linux`, `QEMU`, `CI/CD`):** Reproducible build pipelines, fault-tolerant microservices, event-driven architectures, and automated testing harnesses.
+- **Cybersecurity, Cryptography & Quantitative Systems (`Rust`, `Python`, `TypeScript`):** Transaction & runtime risk analysis, anomaly detection, real-time network telemetry, and algorithmic modeling.
 
 ---
 
